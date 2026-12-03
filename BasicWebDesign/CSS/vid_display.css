@@ -1,5 +1,5 @@
         body { 
-            background-image:src(/BasicWebDesign/ImageGallery/step1.png);/*change this to a relaxed background image*/
+            background-image:url("/BasicWebDesign/ImageGallery/background_1.jpg");/*change this to a relaxed background image*/
             font-family:Helvetica,Arial;
         }
         section {
@@ -18,9 +18,10 @@
             overflow:auto;
             clear:both;
         }
-        div.eximg {
+        img.eximg {
             float:right;
             margin:10px;
+            width:40%;
 /*the height and width will figure themselves out :p*/
         }
         h1 {
