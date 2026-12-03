@@ -1,5 +1,5 @@
         body { 
-            background-color:rgba(165, 65, 135, 1);/*change this to a relaxed background image*/
+            background-image:src(/BasicWebDesign/ImageGallery/step1.png);/*change this to a relaxed background image*/
             font-family:Helvetica,Arial;
         }
         section {
