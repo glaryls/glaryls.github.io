@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Video Embed Tutorial</title>
+    <style>
+    /* plan */
+    /* one section that holds all of the divs, with the images floating to the left and right, alternating.*/
+    /*the center section takes up ~75% of the total website. it is centered.*/
+        body { 
+            background-color:rgba(165, 65, 135, 1);/*change this to a relaxed background image*/
+            font-family:Helvetica,Arial;
+        }
+        section {
+            border:black 1px solid;
+            position:relative;
+            width:75%;
+            margin:auto;
+            background-color:rgba(125, 55, 185,0.6);
+        }
+        div:nth-child(2n){
+            background-color:rgba(255,255,255,0.15);
+        }
+        div {
+            margin:1%;
+            padding:0% 1%;
+            overflow:auto;
+            clear:both;
+        }
+        div.eximg {
+            float:right;
+            margin:10px;
+/*the height and width will figure themselves out :p*/
+        }
+        h1 {
+            text-align:center;
+        }
+        div.video {
+            display:flex;
+            justify-content:center;
+        }
+    </style>
+</head>
+<body>
+<section id="body">
+    
+    <h1>Video Embed Tutorial</h1>
+    
+    <div>
+        <h2>Step one: Prepare rescources</h2>
+            <div class="eximg" > class:eximg </div>
+        <p>Have a website and a dowloadable video for your website. You will also need either a YouTube or Vimeo account.</p>
+    </div>
+        
+    <div>
+        <h2>Step two: Uploading</h2>
+            <div class="eximg" > class:eximg </div>
+        <p>First, you need to dowload the video, then with that, you can go to YouTube or Vimeo (YouTube is featured in the picture) and follow the sites instructions to upload it.</p>
+    </div>
+        
+    <div>
+        <h2>Step three: Generate code for the website</h2>
+            <div class="eximg" > class:eximg </div>
+        <p>With your new posted video, press the 'Share' button. A window will appear and you should press 'Embed'.</p>
+    </div>
+        
+    <div>
+        <h2>Step four: Paste the &lt;iframe&gt; into your website.</h2>
+            <div class="eximg" > class:eximg </div>
+        <p>After the &lt;iframe&gt; has been generated, copy the code, and simply paste it in your website.</p>
+    </div>
+    
+    <div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/kLM8LQbLzYA?si=frB1-cDfFc1fdk4z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</section>
+</body>
+</html>
