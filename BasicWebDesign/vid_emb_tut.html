@@ -3,46 +3,10 @@
 <html lang="en">
 <head>
     <title>Video Embed Tutorial</title>
-    <style>
-    /* plan */
-    /* one section that holds all of the divs, with the images floating to the left and right, alternating.*/
-    /*the center section takes up ~75% of the total website. it is centered.*/
-        body { 
-            background-color:rgba(165, 65, 135, 1);/*change this to a relaxed background image*/
-            font-family:Helvetica,Arial;
-        }
-        section {
-            border:black 1px solid;
-            position:relative;
-            width:75%;
-            margin:auto;
-            background-color:rgba(125, 55, 185,0.6);
-        }
-        div:nth-child(2n){
-            background-color:rgba(255,255,255,0.15);
-        }
-        div {
-            margin:1%;
-            padding:0% 1%;
-            overflow:auto;
-            clear:both;
-        }
-        div.eximg {
-            float:right;
-            margin:10px;
-/*the height and width will figure themselves out :p*/
-        }
-        h1 {
-            text-align:center;
-        }
-        div.video {
-            display:flex;
-            justify-content:center;
-        }
-    </style>
+    <link href="/BasicWebDesign/CSS/vid_display.css" rel="stylesheet' type="text/css">   
 </head>
 <body>
-<section id="body">
+<section>
     
     <h1>Video Embed Tutorial</h1>
     
