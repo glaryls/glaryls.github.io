@@ -3,5 +3,5 @@
 </p>
 <p>
 <br/>
-<a href="/BasicWebDesign/vid_emb_tut.html" target="self"> Video Embed Tutorial </a><br>
+<a href="BasicWebDesign/img-short-assign.html" target="self"> assignment </a><br>
 </p>
