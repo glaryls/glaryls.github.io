@@ -1,33 +1,69 @@
 <!DOCTYPE html>
-<html>
-    <head>
+<html><head>
         <title> another puzzle </title>
         <style>
-            section {
-                display:flex;
-                background-color:blue;
-                flex-wrap:wrap;
-                
+    section {
+        display:flex;
+        background-color:gainsboro;
+        flex-wrap:wrap;
             }
-            div {
-                width:300px;
-                height:150px;
-                background-color:rgba(25,25,25,0.5);
-                margin:5px;
-            }
-        </style>
-    </head>
-    <body>
+    img#penguin {
+        border:black solid 2px;
+        filter:sepia(75%);
+        border-radius:450px;
+    }
+    img#field {
+        border: 35px solid #000;
+        border-image: url(/BasicWebDesign/ImageGallery/img_assign/tic-tac-toe.png) 50 round;
+        filter:grayscale(100%);
+    }
+    img#dino {
+        filter:hue-rotate(90deg) drop-shadow(10px 0px 3px #000);
+    }
+    img#gull {
+        background-image:linear-gradient(320deg, rgba(215, 198, 245, 1) 0%, rgba(170, 147, 230, 1) 50%, rgba(148, 111, 227, 1) 100%);
+    }
+    img#fly {
+        filter:invert(100%);
+        border-radius: 90px 0px;
+    }
+    div#present {
+        position:relative;
+        height:352px;
+        width:400px;
+        color:green;
+        font-size:30px;
+    }
+    img#stage {
+        filter:blur(5px);
+        position:absolute;
+        left:0;
+        top:0;
+    } 
+    p#text {
+        z-index: 100;
+        position: absolute;
+        color: white;
+        font-size: 30px;
+        margin:auto;
+    left:35%;
+    top:50%;
+    }
+</style>
+</head>
+<body>
 <section>
     
-    <div>slight</div>
-    <div>slight</div>
-    <div>slight</div>
-    
-    <div>slight</div>
-    <div>slight</div>
-    <div>slight</div>
+    <img id="penguin" src="/BasicWebDesign/ImageGallery/img_assign/penguins.jpg" alt="image failed to load">
+    <img id="field" src="/BasicWebDesign/ImageGallery/img_assign/football_field.jpg" alt="football field">
+    <img id="dino" src="/BasicWebDesign/ImageGallery/img_assign/dinosaur.png">
+    <img id="gull" src="/BasicWebDesign/ImageGallery/img_assign/seagull.png">
+    <img id="fly" src="/BasicWebDesign/ImageGallery/img_assign/butterfly.jpg">
+    <div id="present">
+    <img id="stage" src="/BasicWebDesign/ImageGallery/img_assign/theater_stage.jpg">
+<p id="text"> Presenting </p>
+    </div>
     
 </section>
-    </body>
-    </html>
+
+</body></html>
