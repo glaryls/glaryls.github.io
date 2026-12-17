@@ -3,5 +3,5 @@
 </p>
 <p>
 <br/>
-<a href="BasicWebDesign/img-short-assign.html" target="self"> assignment </a><br>
+<a href="BasicWebDesign/flashcards.html" target="self"> assignment </a><br>
 </p>
