@@ -1,4 +1,4 @@
-<p> <h1>Sean Miller's Public Tutorial Area</h1>
+<p> <h1>Sean Miller's Public flashcard Area</h1>
 <br/> 
 </p>
 <p>
