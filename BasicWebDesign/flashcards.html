@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Flashcards</title>
+        <style>
+        body {
+            background-color:rgba(199, 91, 62, 1);
+            
+        }
+            section.main {
+                background-color:rgba(255,255,255,0.3);
+                display:flex;
+                flex-wrap:wrap;
+                position:absolute;
+                min-width:420px;
+                border:black 2px solid;
+                justify-content:space-around;
+                padding:15px;
+                margin:15px;
+                z-index:25;
+            }
+            section {
+                display:flex;
+                justify-content:center;
+                flex-wrap:wrap;
+            }
+            div.flashcard {
+                background-color:rgba(199, 71, 62, 1);
+                position:absolute;
+                width:300px;
+                height:150px;
+                border:2px solid black;
+                text-align:center;
+                margin-bottom:5px;
+                transition:transform 3s;
+                z-index:75;
+            }
+            div.flashcard:before {
+                content="answer";
+            }
+            div.flashcard:hover {
+                transform:translateY(-150px);
+            }
+            @keyframes inst {
+                0%{opacity:100%;}
+
+                100%{opacity:0%;}
+            }
+            div.inst {
+                position:fixed;
+                right:0%;
+                top:0%;
+                width:250px;
+                height:300px;
+                border:2px solid black;
+                text-align:center;
+                background-color:rgba(210, 80, 25, 1);
+                z-index:100;
+                animation: inst 3s ease-out 10s 1 forwards;
+            }
+            div.ans {
+                background-color:white;
+                position:relative;
+                margin:5px;
+                height:150px;
+                width:300px;
+            }
+        </style>
+    </head>
+    <body>
+         <div class="inst">
+            <h2>Instructions</h2>
+            <p>When you know the answer to the question on the flashcard, hover your mouse over the bolded text to reveal the answer.<span style="font-size:10px;"> (This message will disappear in 15 seconds.)</span></p></div> 
+            
+        <section class="main"><!-- holds everything else also decorative-->
+        
+        <section><!-- holding the ans divs in place -->
+
+        <div class="ans">
+                
+        <div class="flashcard">
+           <h2>FLASHCARD 1</h2>
+           <p>Define: Supercalender</p>
+        </div>
+        <h2>A: To give a high polish to</h2>
+        </div>
+        
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 2</h2>
+           <p>Define: Veduta</p>
+        </div>
+        <h2>A: Panoramic view of a town</h2>
+        </div>
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 3</h2>
+           <p>Define: Demonomancy</p>
+        </div>
+        <h2>A: Divination using demons</h2>
+        </div>
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 4</h2>
+           <p>Define: Narrowcast</p>
+        </div>
+        <h2>A: To transmit a program aimed at a small segment of the populace</h2>
+        </div>
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 5</h2>
+           <p>Define: Naupathia</p>
+        </div>
+        <h2>A: Sea sickness</h2>
+        </div>
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 6</h2>
+           <p>Define: Boutade</p>
+        </div>
+        <h2>A: Sudden outburst</h2>
+        </div>
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 7</h2>
+           <p>Define: Logarithmancy</p>
+        </div>
+        <h2>A: Divination by means of algorithms</h2>
+        </div>
+        
+            <div class="ans">
+        <div class="flashcard">
+           <h2>FLASHCARD 8</h2>
+           <p>Define: Multivolent</p>
+        </div>
+        <h2>A: Having several differing opinions; disagreeing</h2>
+        </div>
+        
+        </section>
+        
+        </section>
+    </body>
+</html>
